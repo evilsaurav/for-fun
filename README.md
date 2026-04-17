@@ -2,7 +2,7 @@
 
 A fun, interactive Valentine's Day page where the "Yes" button grows bigger every time they click "No" — with falling hearts, cute GIFs, music, and playful toast messages. Built with pure HTML, CSS, and JavaScript.
 
-**Live demo:** [sahilgogna.github.io/v-day](https://sahilgogna.github.io/v-day)
+
 
 
 ---
@@ -13,25 +13,6 @@ You've got three options — pick whatever works for you.
 
 ---
 
-### Option 1: Just Send the Link
-
-No setup needed. Just send this link:
-
-```
-https://sahilgogna.github.io/v-day
-```
-
-That's it. Done. You're welcome.
-
----
-
-### Option 2: Fork It and Make It Yours
-
-Want your own version you can customize? Follow these steps:
-
-#### 1. Fork the Repo
-- Go to [github.com/SahilGogna/v-day](https://github.com/SahilGogna/v-day)
-- Click the **Fork** button in the top-right corner
 - This creates a copy of the repo under your GitHub account
 
 #### 2. Enable GitHub Pages
